@@ -1,7 +1,7 @@
 (This is extremely W.I.P./unfinished, please be patient.)
 Welcome to the Bestiary. Here you'll find information about every NPC in the pack.
 
-For an explanation of what the Ranks mean, click here.  
+For an explanation of what the Ranks mean, click [here](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=-Ranks-=%E2%80%90).  
 For an explanation of what all the Types are, click here.  
 For an explanation for how mobility is ranked, click here.  
 
