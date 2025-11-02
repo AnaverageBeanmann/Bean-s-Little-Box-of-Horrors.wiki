@@ -1,0 +1,2 @@
+<img width="1080" height="1080" alt="npc_vj_blboh_cultist" src="https://github.com/user-attachments/assets/bdcda9b1-02cf-472a-b05d-89e6becac43b" />
+Cultists are Fodder enemies whose main danger comes from their knife throw attacks chipping away at your health.
