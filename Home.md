@@ -1,1 +1,1 @@
-https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=Bestiary=%E2%80%90
+[Click here to go to the Bestiary.](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=Bestiary=%E2%80%90)
