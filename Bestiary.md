@@ -6,7 +6,7 @@ These are the categories, with all their current NPCs
 ## -= The Old Blood =-
 
 ### The Old Blood is the category with the original nine NPCs made for Damned. -
-- Cultist
+- [Cultist](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/Cultist)
 - Wretch
 - Horror
 - Stalker
