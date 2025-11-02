@@ -14,3 +14,6 @@ Cultist: Someone properly affiliated with The Cult.
 Warped: Something that was formerly human, but has been twisted into the state it's currently in.  
 Conduit: An entity acting as a gateway for demonic energy to flow through.  
 Proxy: A person who directly serves a specific entity or group which might not be affiliated with The Cult.  
+
+
+[Back to the Bestiary](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=-Bestiary-=%E2%80%90)
