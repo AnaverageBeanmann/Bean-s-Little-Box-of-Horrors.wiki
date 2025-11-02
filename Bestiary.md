@@ -1,7 +1,11 @@
 (This is extremely W.I.P./unfinished, please be patient.)
 Welcome to the Bestiary. Here you'll find information about every NPC in the pack.
 
-These are the categories, with all their current NPCs
+For an explanation of what the Ranks mean, click here.
+For an explanation of what all the Types are, click here.
+For an explanation for how mobility is ranked, click here.
+
+Here are the categories, with all their current NPCs
 
 ## -= The Old Blood =-
 
