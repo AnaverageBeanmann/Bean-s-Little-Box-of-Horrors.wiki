@@ -3,7 +3,7 @@ Welcome to the Bestiary. Here you'll find information about every NPC in the pac
 
 These are the categories, with all their current NPCs
 
--= The Old Blood =-
+# -= The Old Blood =-
 
 The Old Blood is the category with the original nine NPCs made for Damned. -
 - Cultist
@@ -15,7 +15,7 @@ The Old Blood is the category with the original nine NPCs made for Damned. -
 - Chupacabra
 
 
--= The New Blood =-
+## -= The New Blood =-
 
 The New Blood is for new NPCs that I've made for BLBOH. -
 - Forlorn
@@ -24,7 +24,7 @@ The New Blood is for new NPCs that I've made for BLBOH. -
 - The Psycho
 
 
--= Non-Canons =-
+### -= Non-Canons =-
 
 Non-Canons are also new NPCs I've made for BLBOH, but they don't fit into the overall lore and are mainly here for fun. -
 - Heavy
