@@ -1,5 +1,4 @@
 Rank: Fodder  
-
 Type: Demonoid, Cultist
 
 Health: 100
