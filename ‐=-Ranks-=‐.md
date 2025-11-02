@@ -34,4 +34,4 @@ Features unique to Pursuers can include:
 - Ambience and/or music that accompanies the NPC
 
 
-[Back to the Bestiary](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=Bestiary=%E2%80%90)
+[Back to the Bestiary](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=-Bestiary-=%E2%80%90)
