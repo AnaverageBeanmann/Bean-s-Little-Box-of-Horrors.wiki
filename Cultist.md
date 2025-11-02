@@ -2,10 +2,11 @@ Rank: Fodder
 Type: Demonoid, Cultist  
 Health: 100  
 Attacks:
-- Knife Slash
-- Knife Stab
-- Backstab (TBA)
-- Knife Throw  
+* Knife Slash
+* Knife Stab
+* Backstab (TBA)
+* Knife Throw  
+
 Mobility: (TBA)  
 Weaknesses: Fire (to be elaborated on later)  
 Resistances: None
