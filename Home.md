@@ -1,1 +1,1 @@
-Welcome to the Bean-s-Little-Box-of-Horrors wiki!
+https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=Bestiary=%E2%80%90
