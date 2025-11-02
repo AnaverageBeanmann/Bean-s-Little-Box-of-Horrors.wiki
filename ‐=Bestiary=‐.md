@@ -24,13 +24,13 @@ Here are the categories, with all their current NPCs
 ### The New Blood is for new NPCs that I've made for BLBOH. -
 - Forlorn
 - Crunatus
-- Semper
 - The Psycho
 
 
 ## -= Non-Canons =-
 
 ### Non-Canons are also new NPCs I've made for BLBOH, but they don't fit into the overall lore and are mainly here for fun. -
+- Semper
 - Heavy
 
 
