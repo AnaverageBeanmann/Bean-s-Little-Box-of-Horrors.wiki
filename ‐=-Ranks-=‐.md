@@ -15,9 +15,16 @@ There aren't really any set-in-stone guidelines for what exactly makes an enemy 
 * Are more likely to be a threat on their own without assistance from other enemies
 * Might have some kind of gimmick (like how the Stalker goes incorporeal when its target looks at them)  
 
-test
+Though Aberrants are more of a threat than Fodder, this doesn't mean they always have more health or do more damage than them.  
 ## Demi  
+The Demi Rank is for more dangerous enemies who can easily be a threat on their own without any backup.  
+Demi enemies typically have higher health than Fodder and Aberrant enemies and also have some sort of attack or move that will change the flow of battle when they're present.  
+
 ## Archon  
+The Archon Rank is reserved for boss enemies, those who can likely deal with entire groups by themselves.  
+Currently boss enemies are not a priority. There is only one planned boss as of the time of writing this, and I generally struggle with creating boss enemies (out of every boss enemy I've ever made, I think there's only **one** that I feel somewhat proud of).  
+This rank is currently unused.
+
 ## Pursuer
 
 
