@@ -2,11 +2,20 @@ Ranks helps categorize the NPCs into different tiers, those tiers generally bein
 The Ranks are as follows.
 
 ## Ambient  
-The Ambient Rank is for entities that act more like map hazards than active threats.  
+The Ambient Rank is for entities that act more like map hazards instead of active threats.  
 They move very little, if at all, and they may or may not be destructible/killable.  
 This rank is currently unused.  
 ## Fodder  
+The Fodder Rank is for low-level enemies who aren't very dangerous on their own.  
+Their strength mainly comes from attacking in swarms or attacking alongside higher-rank enemies to support them.  
+Fodder enemies typically don't have that much health and fairly low damage.  
 ## Aberrant  
+The Aberrant Rank is for enemies who manage to distinguish themselves from Fodder and become a more present threat.  
+There aren't really any set-in-stone guidelines for what exactly makes an enemy unique enough to be Aberrant instead of Fodder, but generally they:  
+* Are more likely to be a threat on their own without assistance from other enemies
+* Might have some kind of gimmick (like how the Stalker goes incorporeal when its target looks at them)  
+
+test
 ## Demi  
 ## Archon  
 ## Pursuer
