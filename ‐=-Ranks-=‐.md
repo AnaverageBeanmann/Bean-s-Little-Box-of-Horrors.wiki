@@ -25,7 +25,13 @@ The Archon Rank is reserved for boss enemies, those who can likely deal with ent
 Currently boss enemies are not a priority. There is only one planned boss as of the time of writing this, and I generally struggle with creating boss enemies (out of every boss enemy I've ever made, I think there's only **one** that I feel somewhat proud of).  
 This rank is currently unused.
 
-## Pursuer
+## Pursuer  
+The Pursuer Rank is for enemies that are not designed for combat, but are designed to be threats you run from and avoid.  
+You typically can't fight them back at all, though there are exceptions.  
+Features unique to Pursuers can include:  
+- Complete immunity to damage
+- A jumpscare attack that is guaranteed to kill whatever it's used on
+- Ambience and/or music that accompanies the NPC
 
 
 [Back to the Bestiary](https://github.com/AnaverageBeanmann/Bean-s-Little-Box-of-Horrors/wiki/%E2%80%90=Bestiary=%E2%80%90)
